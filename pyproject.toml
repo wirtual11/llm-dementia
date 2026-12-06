@@ -1,0 +1,24 @@
+[project]
+name = "llm-dementia"
+version = "0.1.0"
+description = "Research how LLM can forget things."
+readme = "README.md"
+authors = [
+    { name = "Wirtual11", email = "22962454+wirtual11@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.15.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[project.scripts]
+llm-dementia = "llm_dementia:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
